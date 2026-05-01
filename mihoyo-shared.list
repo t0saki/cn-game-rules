@@ -1,0 +1,26 @@
+# 米哈游 / HoYoverse 跨游戏共用域名
+# 这些域名同时承载 原神 / 星铁 / 绝区零 等多款游戏的 SDK / 登录 / 公告 / 支付
+# 来源：v2fly/domain-list-community {data/mihoyo-cn, data/hoyoverse}
+
+# === 国服共用 ===
+DOMAIN-SUFFIX,mihoyo.com            # 米哈游主域：dispatch SDK 子域、登录、公告、支付
+DOMAIN-SUFFIX,miyoushe.com          # 米游社（社区，等同国际版 HoYoLab）
+DOMAIN-SUFFIX,mhystatic.com         # 米哈游静态资源
+DOMAIN-SUFFIX,mhyurl.cn             # 米哈游短链
+DOMAIN-SUFFIX,mihayo.com            # 米哈游异拼写域
+DOMAIN-SUFFIX,mihayou.com           # 米哈游异拼写域
+DOMAIN-SUFFIX,mihoyocg.com          # 米哈游 CG 资源
+DOMAIN-SUFFIX,mihoyogift.com        # 米哈游礼包
+DOMAIN-SUFFIX,mihoyomall.com        # 米哈游商城
+
+# === 国际服共用 ===
+DOMAIN-SUFFIX,hoyoverse.com         # HoYoverse 主域：海外 dispatch、SDK、账号
+DOMAIN-SUFFIX,hoyolab.com           # HoYoLab 国际社区
+DOMAIN-SUFFIX,hoyo.link             # 短链
+DOMAIN-SUFFIX,n0vadesktop.com       # HoYoPlay (n0va) 启动器域
+
+# 备注：
+# - 启动器/客户端下载相关子域已被划到 download-cdn-exclude.list，如：
+#   sdk-static.mihoyo.com / sdk-os-static.mihoyo.com / launcher-webstatic.mihoyo.com
+#   bh3-launcher-static.mihoyo.com / hk4e-launcher-static.hoyoverse.com / hkrpg-launcher-static.hoyoverse.com
+# - 日志/广告埋点子域已划到 tracking-exclude.list

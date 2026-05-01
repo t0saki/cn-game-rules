@@ -1,0 +1,13 @@
+# 崩坏:星穹铁道 / Honkai: Star Rail - 游玩服务器域名
+
+# 国服 - 主游戏域（含 dispatch / gateway）
+DOMAIN-SUFFIX,bhsr.com
+
+# 国际服 - 主域
+DOMAIN-SUFFIX,starrails.com
+DOMAIN-SUFFIX,honkaistarrail.com
+
+# 备注：
+# 国服 SDK/登录/公告/支付落在 mihoyo.com（见 mihoyo-shared.list）
+# 国际服 SDK/账号在 hoyoverse.com（见 mihoyo-shared.list）
+# 启动器静态资源 hkrpg-launcher-static.hoyoverse.com 已划入 download-cdn-exclude.list

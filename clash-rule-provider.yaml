@@ -1,0 +1,50 @@
+# Clash / Mihomo classical 规则集
+# 涵盖：原神 / 崩坏:星穹铁道 / 绝区零 / 鸣潮 - 国服 + 国际服 游玩流量
+# 不含下载/补丁/启动器/日志埋点（见同目录 download-cdn-exclude.list 与 tracking-exclude.list）
+
+payload:
+  # === 原神 ===
+  - DOMAIN-SUFFIX,yuanshen.com
+  - DOMAIN-SUFFIX,genshinimpact.com
+
+  # === 崩坏:星穹铁道 ===
+  - DOMAIN-SUFFIX,bhsr.com
+  - DOMAIN-SUFFIX,starrails.com
+  - DOMAIN-SUFFIX,honkaistarrail.com
+
+  # === 绝区零 ===
+  - DOMAIN-SUFFIX,juequling.com
+  - DOMAIN-SUFFIX,zenlesszonezero.com
+
+  # === 米哈游 / HoYoverse 共用 SDK / 登录 / 公告 ===
+  - DOMAIN-SUFFIX,mihoyo.com
+  - DOMAIN-SUFFIX,miyoushe.com
+  - DOMAIN-SUFFIX,mhystatic.com
+  - DOMAIN-SUFFIX,mhyurl.cn
+  - DOMAIN-SUFFIX,mihayo.com
+  - DOMAIN-SUFFIX,mihayou.com
+  - DOMAIN-SUFFIX,mihoyocg.com
+  - DOMAIN-SUFFIX,mihoyogift.com
+  - DOMAIN-SUFFIX,mihoyomall.com
+  - DOMAIN-SUFFIX,hoyoverse.com
+  - DOMAIN-SUFFIX,hoyolab.com
+  - DOMAIN-SUFFIX,hoyo.link
+  - DOMAIN-SUFFIX,n0vadesktop.com
+
+  # === 鸣潮 / Wuthering Waves (Kuro Games) ===
+  # 国服游戏域
+  - DOMAIN-SUFFIX,aki-game.com
+  - DOMAIN-SUFFIX,aki-game2.com
+  - DOMAIN-SUFFIX,kurobbs.com
+  - DOMAIN-SUFFIX,kurogames.com
+  # 国际服游戏域
+  - DOMAIN-SUFFIX,aki-game.net
+  - DOMAIN-SUFFIX,aki-game2.net
+  # 共用 SDK / 启动器 / 数据接收 / 后端
+  - DOMAIN-SUFFIX,kurogame-service.com
+  - DOMAIN-SUFFIX,kurogame.net
+  - DOMAIN-SUFFIX,kurogame.com
+  - DOMAIN-SUFFIX,kurogame.xyz
+  - DOMAIN-SUFFIX,carystudio.com
+  - DOMAIN-SUFFIX,kurogames.net
+  - DOMAIN-SUFFIX,kuropage.com

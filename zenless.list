@@ -1,0 +1,11 @@
+# 绝区零 / Zenless Zone Zero - 游玩服务器域名
+
+# 国服 - 主域（含 dispatch / gateway）
+DOMAIN-SUFFIX,juequling.com
+
+# 国际服 - 主域
+DOMAIN-SUFFIX,zenlesszonezero.com
+
+# 备注：
+# 国服 SDK/账号 落在 mihoyo.com（见 mihoyo-shared.list）
+# 国际服 SDK/账号 落在 hoyoverse.com（见 mihoyo-shared.list）

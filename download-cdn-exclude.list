@@ -1,0 +1,41 @@
+# 下载 / 补丁 / 启动器静态资源 - 建议走直连或专门下载出口
+# 在 SUFFIX 表前置一条 RULE-SET,...,DIRECT 即可剔除
+# 来源：UIGF-org/mihoyo-api-collect launcher API 文档 + Aegis 注释 + DevilProMT/wicked-waifus-rs 官方配置 + Wuthery/kuro.py + archive.org
+
+# ===========================================================
+# 米哈游 / HoYoverse 启动器 API
+# ===========================================================
+DOMAIN,api-launcher.mihoyo.com                    # 国服 星穹铁道 启动器接口
+DOMAIN,bh3-launcher-static.mihoyo.com             # 国服 崩坏3 启动器静态资源
+DOMAIN,sdk-static.mihoyo.com                      # 国服启动器静态资源
+DOMAIN,sdk-os-static.mihoyo.com                   # 国际服启动器静态资源
+DOMAIN,hk4e-launcher-static.hoyoverse.com         # 国际服 原神 启动器
+DOMAIN,hkrpg-launcher-static.hoyoverse.com        # 国际服 星穹铁道 启动器
+DOMAIN,launcher-webstatic.mihoyo.com              # 启动器横幅/资讯静态图
+
+# 自动补丁 / 客户端包：命名约定 autopatch{cn,hk,os,sea}.<game-domain>.com
+DOMAIN-KEYWORD,autopatch                          # 一括子覆盖所有补丁分发子域
+# 已知确认子域：
+# - autopatchcn.yuanshen.com   原神 国服补丁/客户端
+# - autopatchhk.yuanshen.com   原神 港台
+# - autopatchos.yuanshen.com   原神 海外（旧）
+# - autopatchsea.yuanshen.com  原神 东南亚
+
+# ===========================================================
+# 鸣潮 / Wuthering Waves 下载 CDN
+# ===========================================================
+
+# 国服客户端资源（多云分发）
+DOMAIN,cdn-aliyun-cn-mc.aki-game.com              # 阿里云 CDN
+DOMAIN,cdn-qcloud-cn-mc.aki-game.com              # 腾讯云 CDN
+DOMAIN,cdn-huoshan-cn-mc.aki-game.com             # 火山引擎 CDN
+DOMAIN,aki-gm-resources-back-qiniu.aki-game.com   # 七牛云 公告/资源备份
+
+# 启动器 / 媒体 CDN
+DOMAIN,prod-cn-alicdn-gamestarter.kurogame.com    # 国服启动器（阿里云CDN）
+DOMAIN,prod-alicdn-gamestarter.kurogame.com       # 国际启动器（阿里云CDN）
+DOMAIN,hw-media-cdn-mingchao.kurogame.com         # 鸣潮媒体（华为云CDN）
+DOMAIN,prod-volcdn-gamestarter.kurogame.net       # 启动器（火山CDN）
+
+# 库洛 SDK 资源 CDN
+DOMAIN,sdk-prod-cdn-aws.kurogame-service.com      # 库洛 SDK CDN (AWS)

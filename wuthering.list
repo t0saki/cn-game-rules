@@ -1,0 +1,33 @@
+# 鸣潮 / Wuthering Waves (库洛 Kuro Games) - 游玩服务器域名
+# 来源：v2fly/data/kurogames + Zulfatok抓包 + Wuthery/kuro.py 路由 + DevilProMT/wicked-waifus-rs 官方配置 + TomyJan/Kuro-API-Collection
+# 注意：下载/补丁/启动器 CDN 已划入 download-cdn-exclude.list
+
+# === 国服 实时游戏 / Gateway / 数据上报 ===
+DOMAIN-SUFFIX,aki-game.com           # 国服主域 (UI/公告/CDN 入口)
+DOMAIN-SUFFIX,aki-game2.com          # 国服抽卡/资源 API (gmserver-api.aki-game2.com)
+DOMAIN-SUFFIX,kurobbs.com            # 库街区/账号登录 (api.kurobbs.com)
+DOMAIN-SUFFIX,kurogames.com          # 国服官网/SDK (mc.*/sdk.*/wutheringwaves.*)
+
+# === 国际服 ===
+DOMAIN-SUFFIX,aki-game.net           # 国际主域 + 实时数据 (us-/pus-datareceiver.aki-game.net + gar-service.aki-game.net 用户区服)
+DOMAIN-SUFFIX,aki-game2.net          # 国际抽卡 API (gmserver-api.aki-game2.net)
+
+# === 共用 SDK / 账号 / 支付 / 启动器 ===
+DOMAIN-SUFFIX,kurogame-service.com   # SDK API/账号/支付 (sdkapi.* / payment.*)
+DOMAIN-SUFFIX,kurogame.net           # 启动器 SDK API (pc-launcher-sdk-api.kurogame.net)
+DOMAIN-SUFFIX,kurogame.com           # 启动器/媒体 CDN 主域 (子域含下载, 部分游玩)
+DOMAIN-SUFFIX,kurogame.xyz           # 海外数据接收 (qcloud-sg-datareceiver.kurogame.xyz)
+DOMAIN-SUFFIX,carystudio.com         # 后端基础设施 (svr.d.carystudio.com)
+
+# === 国际宣传/活动门户（可选，非游玩必要） ===
+DOMAIN-SUFFIX,kuropage.com           # wutheringwaves.kuropage.com
+
+# === 已注册但用途待查 ===
+DOMAIN-SUFFIX,kurogames.net          # DNS 解析至 8.219.159.5 (阿里云海外), trip14nm/pic2/wuwa_domain.yaml 列入
+
+# === 游戏 UDP/TCP 端口（实时战斗/匹配） ===
+# 来自 Zulfatok/SANZ-WutheringWaves 抓包
+DST-PORT,9090
+DST-PORT,10012
+DST-PORT,10301
+DST-PORT,11003-21909

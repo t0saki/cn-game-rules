@@ -1,0 +1,15 @@
+# 原神 / Genshin Impact - 游玩服务器域名
+# 已剔除下载/启动器静态资源子域，详见 download-cdn-exclude.list
+
+# 国服 - 主域（含 dispatch、SDK、API、CDN 部分）
+DOMAIN-SUFFIX,yuanshen.com
+
+# 国际服 - 客户端门户与部分公告/活动域
+DOMAIN-SUFFIX,genshinimpact.com
+
+# 备注：
+# 国服游戏端口流量（dispatch/gateway）由 *.yuanshen.com 一括子覆盖，例如：
+#   cnasiadispatch.yuanshen.com / cnbeta01dispatch.yuanshen.com / overseauspider.yuanshen.com
+# 国际服 dispatch/SDK 在 *.hoyoverse.com（见 mihoyo-shared.list 的 hoyoverse.com 条目），例如：
+#   osasiadispatch.yuanshen.com / hk4e-sdk-os.hoyoverse.com / api-account-os.hoyoverse.com
+# 国服 SDK/账号/登录/公告还会落在 mihoyo.com（见 mihoyo-shared.list）

@@ -1,0 +1,16 @@
+# 日志上传 / 性能埋点 / 广告 - 可选直连或拒绝
+# 来源：v2fly @ads 标签 + Aegis 标注
+
+# === 米哈游 国服 ===
+DOMAIN,log-upload.mihoyo.com                # v2fly @ads
+DOMAIN,ad-log-upload.mihoyo.com             # 广告日志上传
+DOMAIN,sdk-log-upload.mihoyo.com            # SDK 日志上传
+DOMAIN,apm-log-upload-v6.mihoyo.com         # 性能日志
+DOMAIN,log-upload-v6.mihoyo.com             # 通用日志
+DOMAIN,ys-log-upload.mihoyo.com             # 原神日志上传
+DOMAIN,h5log-api-dualstack.mihoyo.com       # H5 日志接口
+
+# === HoYoverse 海外 ===
+DOMAIN,log-upload-os.hoyoverse.com          # v2fly @ads
+
+# 备注：完全屏蔽用 REJECT；走直连保留功能但不计入加速通道用 DIRECT
